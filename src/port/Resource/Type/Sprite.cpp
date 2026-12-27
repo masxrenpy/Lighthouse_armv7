@@ -43,6 +43,7 @@ void Sprite::BuildSpriteStructure() {
         }
 
         frameSizes.push_back(frameSize);
+        totalSize = Align8(totalSize);
         frameOffsets.push_back(totalSize);
         totalSize += frameSize;
     }
