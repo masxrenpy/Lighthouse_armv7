@@ -226,6 +226,7 @@ class MainActivity : SDLActivity() {
         goFullscreen()
         setupControllerOverlay()
         attachController()
+        ControlsEditor(this).install()
     }
 
     /**
